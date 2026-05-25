@@ -1,0 +1,26 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Space+Grotesk:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Space Grotesk", sans-serif;
+  --font-mono: "JetBrains Mono", monospace;
+
+  --color-gold-accent: #D4A373;
+  --color-gold-dark: #b88656;
+  --color-charcoal-deep: #0A0A0A;
+  --color-charcoal-panel: #161616;
+  --color-charcoal-card: #111111;
+  --color-charcoal-btn: #1F1F1F;
+  --color-charcoal-accent-btn: #2A2A2A;
+  --color-charcoal-border: #282828;
+}
+
+/* Custom visual adjustments for button presses and subtle key shadow styling */
+button {
+  transition: all 100ms cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+button:active {
+  transform: scale(0.96);
+}

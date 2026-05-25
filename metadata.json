@@ -1,0 +1,6 @@
+{
+  "name": "Calculator",
+  "description": "A clean, modern, and highly tactile web calculator featuring essential mathematical operations, calculation history, memory registry, and keyboard navigation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
